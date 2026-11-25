@@ -415,7 +415,7 @@ mod test {
     use bellpepper_core::ConstraintSystem;
     use blstrs::Scalar as Fr;
     use ff::Field;
-    use rand_core::{RngCore, SeedableRng};
+    use rand_core::{Rng, SeedableRng};
     use rand_xorshift::XorShiftRng;
 
     #[test]
