@@ -11,7 +11,7 @@ homepage = "https://github.com/filecoin-project/bellpepper"
 license = "MIT/Apache-2.0"
 repository = "https://github.com/filecoin-project/bellpepper"
 version = "0.5.0"
-readme = "../../README.md"
+readme = "README.md"
 edition = "2021"
 rust-version = "1.85.0"
 
