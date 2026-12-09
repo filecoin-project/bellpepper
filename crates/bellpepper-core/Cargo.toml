@@ -7,10 +7,10 @@ authors = [
 ]
 description = "Core elements for a SNARK Circuit library"
 documentation = "https://docs.rs/bellpepper-core"
-homepage = "https://github.com/argumentcomputer/bellpepper"
+homepage = "https://github.com/filecoin-project/bellpepper"
 license = "MIT/Apache-2.0"
-repository = "https://github.com/argumentcomputer/bellpepper"
-version = "0.4.0"
+repository = "https://github.com/filecoin-project/bellpepper"
+version = "0.5.0"
 readme = "../../README.md"
 edition = "2021"
 rust-version = "1.85.0"
