@@ -12,6 +12,8 @@ permissions:
 
 jobs:
   licenses-audits:
+    # Branch protection on main requires this check name.
+    name: licenses-audits / cargo-deny (advisories, licenses, bans, ...)
     runs-on: ubuntu-latest
     env:
       RUSTUP_TOOLCHAIN: 1.99.1

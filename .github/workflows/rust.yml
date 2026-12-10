@@ -42,10 +42,14 @@ jobs:
 
   msrv:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [bellpepper-core, bellpepper]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal
-      - name: Check both libraries on their declared MSRV
+      - name: Check the library on the declared MSRV
         env:
           CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS: fallback
         run: |
@@ -56,4 +60,4 @@ jobs:
             cargo update -p blake2s_simd --precise 1.0.3
           fi
           rustup toolchain install "$msrv" --profile minimal
-          cargo +"$msrv" check --locked --workspace --lib
+          cargo +"$msrv" check --locked --lib -p ${{ matrix.package }}
