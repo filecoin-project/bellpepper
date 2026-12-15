@@ -44,14 +44,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Check the library on the declared MSRV
-        env:
-          CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS: fallback
         run: |
           msrv=$(cargo metadata --no-deps --format-version 1 | jq -er '[.packages[].rust_version] | unique | if length == 1 then .[0] else error("workspace MSRVs differ") end')
           cargo generate-lockfile
-          # Before the ff 0.14 upgrade, blake2s_simd 1.0.4+ needs Edition 2024 but does not declare its MSRV.
-          if [ "$msrv" = "1.66.0" ]; then
-            cargo update -p blake2s_simd --precise 1.0.3
-          fi
           rustup toolchain install "$msrv" --profile minimal
           cargo +"$msrv" check --locked --lib -p ${{ matrix.package }}
