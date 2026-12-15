@@ -1,5 +1,6 @@
 [alias]
-# Cargo 1.66 uses this alias for workspace-wide lints.
+# Project-wide lints for `cargo xclippy`. They stay in an alias while the MSRV
+# is below 1.74: older Cargo does not support `[workspace.lints]`.
 xclippy = [
     "clippy", "--workspace", "--all-targets", "--",
     "-Wclippy::all",
