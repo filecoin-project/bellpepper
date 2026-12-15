@@ -27,7 +27,7 @@ hex-literal = "0.4"
 blstrs = { workspace = true }
 rand_core = { workspace = true }
 rand_xorshift = { workspace = true }
-sha2 = "0.10.7"
+sha2 = "0.11.3"
 
 [badges]
 maintenance = { status = "actively-developed" }
