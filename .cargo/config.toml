@@ -1,8 +1,6 @@
 [alias]
-# Collection of project wide clippy lints. This is done via an alias because
-# clippy doesn't currently allow for specifiying project-wide lints in a
-# configuration file. This is a similar workaround to the ones presented here:
-# <https://github.com/EmbarkStudios/rust-ecosystem/issues/59>
+# Project-wide lints for `cargo xclippy`. They stay in an alias while the MSRV
+# is below 1.74: older Cargo does not support `[workspace.lints]`.
 xclippy = [
     "clippy", "--workspace", "--all-targets", "--",
     "-Wclippy::all",
