@@ -278,7 +278,7 @@ mod test {
     use bellpepper_core::test_cs::*;
     use blstrs::Scalar as Fr;
     use hex_literal::hex;
-    use rand_core::{RngCore, SeedableRng};
+    use rand_core::{Rng, SeedableRng};
     use rand_xorshift::XorShiftRng;
 
     #[test]
