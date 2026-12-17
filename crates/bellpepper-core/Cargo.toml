@@ -15,6 +15,9 @@ readme = "../../README.md"
 edition = "2021"
 rust-version = "1.85.0"
 
+[lints]
+workspace = true
+
 [dependencies]
 blake2s_simd = { workspace = true }
 byteorder = { workspace = true }

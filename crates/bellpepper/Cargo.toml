@@ -15,6 +15,9 @@ readme = "README.md"
 edition = "2021"
 rust-version = "1.85.0"
 
+[lints]
+workspace = true
+
 [dependencies]
 bellpepper-core = { version = "0.4", path = "../bellpepper-core" }
 byteorder = { workspace = true }
