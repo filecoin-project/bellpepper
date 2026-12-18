@@ -1,4 +1,4 @@
-# bellpepper [![Crates.io](https://img.shields.io/crates/v/bellpepper.svg)](https://crates.io/crates/bellpepper) [![dependency status](https://deps.rs/repo/github/argumentcomputer/bellpepper/status.svg)](https://deps.rs/repo/github/argumentcomputer/bellpepper) [![Build status](https://img.shields.io/github/actions/workflow/status/argumentcomputer/bellpepper/rust.yml?branch=main)](https://github.com/argumentcomputer/bellpepper/actions)
+# bellpepper [![Crates.io](https://img.shields.io/crates/v/bellpepper.svg)](https://crates.io/crates/bellpepper) [![dependency status](https://deps.rs/repo/github/filecoin-project/bellpepper/status.svg)](https://deps.rs/repo/github/filecoin-project/bellpepper) [![Build status](https://img.shields.io/github/actions/workflow/status/filecoin-project/bellpepper/rust.yml?branch=main)](https://github.com/filecoin-project/bellpepper/actions)
 
 > This is a fork of the great [bellperson](https://github.com/filecoin-project/bellperson) library,
 > Itself a fork of the great [bellman](https://github.com/zkcrypto/bellman) library.
