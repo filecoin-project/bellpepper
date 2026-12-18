@@ -43,9 +43,9 @@ jobs:
         package: [bellpepper-core, bellpepper]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Check the library on the declared MSRV
+      - name: Check all targets on the declared MSRV
         run: |
           msrv=$(cargo metadata --no-deps --format-version 1 | jq -er '[.packages[].rust_version] | unique | if length == 1 then .[0] else error("workspace MSRVs differ") end')
           cargo generate-lockfile
           rustup toolchain install "$msrv" --profile minimal
-          cargo +"$msrv" check --locked --lib -p ${{ matrix.package }}
+          cargo +"$msrv" check --locked --all-targets -p ${{ matrix.package }}
