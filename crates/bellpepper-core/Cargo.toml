@@ -27,7 +27,7 @@ thiserror = "1.0.44"
 
 [dev-dependencies]
 blstrs = { workspace = true }
-criterion = "0.5.1"
+criterion = "0.8.2"
 rand_core = { workspace = true}
 rand_xorshift = { workspace = true }
 
